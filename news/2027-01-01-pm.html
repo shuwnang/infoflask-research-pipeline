@@ -1,0 +1,289 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>2027-01-01 晚報｜INFOFLASK 新聞</title><style>
+    :root {
+      --bg:#0A0C10; --surface:#12151C; --surface-2:#171B24; --surface-3:#1D2330;
+      --surface-grad:#151A23; --row-line:#1A1F29;
+      --border:#232936; --border-strong:#2E3646;
+      --text:#E7EBF2; --text-2:#9AA4B2; --text-3:#5C6675;
+      --accent:#E8C158; --accent-soft:rgba(232,193,88,0.10); --link:#6CA8FF;
+      --up:#F0544C; --up-bright:#FF7B72; --up-bg:#1D0F0E;
+      --dn:#3FBF7F; --dn-bright:#5CD99A; --dn-bg:#0C1B14;
+      --warn:#F5A524; --risk:#F0544C;
+      --sb-thumb:#2A3140; --sb-thumb-h:#38424F;
+      --grp-hv:#FF9E97; --grp-bk:#E8C158; --grp-hf:#B48CFF; --grp-hb:#4FD8C8;
+    }
+    ::-webkit-scrollbar { width:8px; height:8px; }
+    ::-webkit-scrollbar-thumb { background:var(--sb-thumb); border-radius:4px; }
+    ::-webkit-scrollbar-thumb:hover { background:var(--sb-thumb-h); }
+    ::-webkit-scrollbar-track { background:transparent; }
+    ::selection { background:rgba(108,168,255,0.28); }
+
+:root{--accent-2:#F0D488;--shadow:0 10px 32px rgba(0,0,0,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);
+font-family:"Inter","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.75;
+-webkit-font-smoothing:antialiased;
+background-image:radial-gradient(1100px 420px at 50% -180px,rgba(232,193,88,.07),transparent 70%)}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:880px;margin:0 auto;padding:24px 18px 90px}
+/* 全站標準 sticky 表頭（2026-09-02 由頁內 .sitenav 升級） */
+header.site{display:flex;align-items:center;flex-wrap:wrap;gap:14px;padding:12px 22px;
+background:rgba(10,12,16,0.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+border-bottom:1px solid var(--border);position:sticky;top:0;z-index:20}
+.brand{font-size:17px;font-weight:900;color:#fff;letter-spacing:0.08em;white-space:nowrap}
+.brand-page{font-size:13px;font-weight:500;color:var(--text-3);margin-left:2px}
+.site-nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.nav-link{color:var(--text-2);text-decoration:none;font-size:13px;font-weight:500;
+padding:5px 14px;border:1px solid var(--border);border-radius:999px;
+white-space:nowrap;transition:all .15s ease}
+.nav-link:hover{color:var(--text);border-color:var(--border-strong);background:var(--surface-2);text-decoration:none}
+.nav-link.active{color:var(--accent);border-color:var(--accent);background:var(--accent-soft);pointer-events:none}
+footer{max-width:880px;margin:0 auto;padding:0 18px 24px;font-size:11.5px;color:var(--text-3);line-height:1.8}
+footer .fline{border-top:1px solid var(--border);padding-top:12px}
+h1{font-size:1.45rem;letter-spacing:.02em;margin-bottom:2px}
+.sub{color:var(--text-3);font-size:.85rem;margin-bottom:20px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px;position:sticky;top:53px;z-index:5;
+padding:12px 0;background:rgba(10,12,16,.82);backdrop-filter:blur(10px);
+-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.nav a{background:var(--surface-2);border:1px solid var(--border);border-radius:20px;
+padding:4px 13px;font-size:.78rem;color:var(--text-2);transition:.15s}
+.nav a:hover{color:var(--accent);border-color:rgba(232,193,88,.45);text-decoration:none;
+background:var(--accent-soft)}
+.theme{background:linear-gradient(180deg,var(--surface-2),var(--surface) 42%);
+border:1px solid var(--border);border-radius:18px;padding:26px 28px 22px;margin-bottom:22px;
+box-shadow:var(--shadow);scroll-margin-top:64px;position:relative;overflow:hidden}
+.theme:before{content:"";position:absolute;inset:0 auto auto 0;width:100%;height:2px;
+background:linear-gradient(90deg,var(--accent),rgba(232,193,88,.06) 55%,transparent)}
+.tnum{position:absolute;top:18px;right:22px;font-size:2rem;font-weight:800;
+color:rgba(232,193,88,.13);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.theme h2{font-size:1.22rem;line-height:1.55;margin-bottom:6px;padding-right:56px;
+background:linear-gradient(90deg,var(--accent-2),var(--accent));
+-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.tmeta{color:var(--text-3);font-size:.75rem;margin-bottom:14px;display:flex;gap:8px;align-items:center}
+.tmeta:before{content:"";width:18px;height:1px;background:var(--accent);opacity:.6}
+.art{color:var(--text-2);font-size:.94rem;line-height:1.85;margin-bottom:16px;
+padding:12px 16px;background:rgba(255,255,255,.02);border-left:3px solid var(--border-strong);
+border-radius:0 10px 10px 0;white-space:pre-wrap}
+.facts{margin-bottom:6px}
+.facts li{list-style:none;position:relative;color:var(--text);font-size:.96rem;line-height:1.7;
+padding:9px 4px 9px 30px;border-bottom:1px solid rgba(255,255,255,.045)}
+.facts li:last-child{border-bottom:none}
+.facts li:before{content:"";position:absolute;left:8px;top:1.05em;width:7px;height:7px;
+border-radius:2px;background:linear-gradient(135deg,var(--accent-2),var(--accent));
+transform:rotate(45deg)}
+.facts li:hover{background:rgba(255,255,255,.025);border-radius:8px}
+.watch{background:var(--accent-soft);border:1px solid rgba(232,193,88,.22);
+border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 10px 10px 0;
+font-size:.88rem;color:var(--text-2);margin:14px 0 4px}
+details{margin-top:14px;border-top:1px solid var(--border);padding-top:10px}
+summary{color:var(--text-3);font-size:.8rem;cursor:pointer;transition:.15s}
+summary:hover{color:var(--text-2)}
+details a{display:block;padding:4px 0;font-size:.85rem}
+details .src{color:var(--text-3);font-size:.73rem;margin-left:6px}
+.top{margin-bottom:14px}
+.top a{font-size:.85rem;color:var(--text-2)}
+/* ── 首頁 ── */
+.hero{text-align:center;padding:40px 0 8px}
+.hero h1{font-size:1.9rem;letter-spacing:.05em;
+background:linear-gradient(90deg,var(--text) 20%,var(--accent-2) 60%,var(--accent));
+-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero .sub{margin-top:8px;margin-bottom:0;letter-spacing:.03em}
+.searchcard{background:linear-gradient(180deg,var(--surface-2),var(--surface) 55%);
+  border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin:18px 0 30px;
+  box-shadow:var(--shadow)}
+.schead{font-size:1rem;font-weight:600;color:var(--accent);margin-bottom:12px}
+.scupd{font-size:.72rem;color:var(--text-3);font-weight:400;margin-left:10px}
+.searchrow{display:flex;gap:10px;margin-bottom:6px}
+.searchrow input{flex:1;background:var(--surface);border:1px solid var(--border-strong);
+  border-radius:12px;padding:11px 15px;color:var(--text);font-size:.95rem;outline:none}
+.searchrow input:focus{border-color:var(--accent)}
+.searchrow button{background:var(--accent-soft);border:1px solid rgba(232,193,88,.45);
+  color:var(--accent);border-radius:12px;padding:0 20px;font-size:.9rem;cursor:pointer}
+.rhead{font-size:1rem;font-weight:600;color:var(--accent);margin:12px 0 6px}
+.empty{color:var(--text-3);padding:16px 0;text-align:center;font-size:.86rem}
+.pone{font-size:.84rem;color:var(--text-2);margin-top:4px}
+.dgroup{margin-bottom:26px}
+.dgroup h3{font-size:.95rem;color:var(--text-2);margin-bottom:10px;font-weight:600;
+  border-left:3px solid var(--accent);padding-left:10px}
+.edrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.edcard{display:block;background:linear-gradient(180deg,var(--surface-2),var(--surface) 55%);
+  border:1px solid var(--border);border-radius:16px;padding:20px 22px;transition:.2s;
+  position:relative;overflow:hidden}
+.edcard:after{content:"";position:absolute;inset:0;opacity:0;transition:.25s;pointer-events:none;
+  background:radial-gradient(420px 140px at 50% 0%,rgba(232,193,88,.10),transparent 70%)}
+.edcard:hover{border-color:rgba(232,193,88,.35);text-decoration:none;
+  transform:translateY(-3px);box-shadow:var(--shadow)}
+.edcard:hover:after{opacity:1}
+.badge{display:inline-block;font-size:.72rem;border-radius:20px;padding:2px 11px;margin-right:8px;
+  border:1px solid rgba(232,193,88,.4);color:var(--accent);background:var(--accent-soft)}
+.badge.pm{border-color:rgba(108,168,255,.4);color:var(--link);background:rgba(108,168,255,.08)}
+.badge.rp{border-color:rgba(63,191,127,.4);color:var(--dn-bright);background:rgba(63,191,127,.08)}
+.badge.bk{border-color:rgba(180,140,255,.4);color:#B48CFF;background:rgba(180,140,255,.08)}
+.edcard .cnt{color:var(--text-3);font-size:.76rem}
+.tlist{margin-top:12px}
+.tlist li{list-style:none;padding:4px 0 4px 16px;position:relative;color:var(--text-2);
+  font-size:.86rem;line-height:1.5}
+.tlist li:before{content:"›";position:absolute;left:2px;color:var(--accent);font-weight:700}
+.hotrow{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.hotchip{font-size:.78rem;border:1px solid var(--border-strong);border-radius:20px;
+  padding:3px 12px;color:var(--text-2);background:var(--surface-2)}
+.hotchip b{color:var(--accent);font-weight:600}
+.post{margin:14px 0;padding:12px 14px;border:1px solid var(--border);border-radius:10px;
+  background:var(--surface-2)}
+.post .ptitle{font-size:.9rem;font-weight:600;line-height:1.5}
+.post .ptitle a{color:var(--text)}
+.post .pmeta{font-size:.72rem;color:var(--text-3);margin:2px 0 6px}
+.post ul{margin:0;padding-left:18px}
+.post li{font-size:.84rem;color:var(--text-2);line-height:1.6}
+.sent{display:inline-block;font-size:.7rem;border-radius:4px;padding:1px 7px;margin-left:6px}
+.sent.bull{color:var(--up-bright);background:rgba(240,84,76,.12)}
+.sent.bear{color:var(--dn-bright);background:rgba(63,191,127,.12)}
+.sent.mix{color:var(--accent);background:var(--accent-soft)}
+.sent.neu{color:var(--text-3);background:var(--surface-3)}
+
+    @media (max-width: 768px) {
+      header { padding:10px 12px; gap:8px; }
+      .brand { font-size:15px; }
+      .site-nav { gap:6px; }
+      .nav-link { padding:4px 10px; font-size:12px; }
+      .date-badge { flex-basis:100%; margin-left:0; }
+      .subtitle { padding-left:12px; padding-right:12px; }
+      .stats-row { padding:12px 12px 4px; gap:8px; }
+      .stat { min-width:calc(50% - 8px); flex:1; padding:10px 12px; }
+      h2 { padding-left:12px; padding-right:12px; }
+      .actions-row { padding:0 12px; }
+      .table-wrap { margin:0 8px 8px; border-radius:10px; }
+      td, thead th { padding:8px 8px; }
+      footer { padding:14px 12px 20px; }
+    }
+
+@media (max-width: 768px){.wrap{padding:16px 10px 60px}.nav{top:0}}
+</style></head><body>
+<header class="site">
+<div class="brand">INFOFLASK<span class="brand-page">｜新聞</span></div>
+<nav class="site-nav">
+<a href="../index.html" class="nav-link">首頁</a>
+<a href="../scores.html" class="nav-link">評分表</a>
+<a href="../holdings.html" class="nav-link">高波動能</a>
+<a href="../sub.html" class="nav-link">籌碼趨勢</a>
+<a href="../short3d.html" class="nav-link">高頻動能</a>
+<a href="../shortbk.html" class="nav-link">高頻籌碼</a>
+<a href="../shdd50.html" class="nav-link">shdd+50</a>
+<a href="../p2050.html" class="nav-link">P20/50</a>
+<a href="../performance.html" class="nav-link">績效表</a>
+<a href="../market.html" class="nav-link">大盤觀測</a>
+<a href="../reports.html" class="nav-link">研究報告</a>
+<a href="../broker_digest.html" class="nav-link">券商報告</a>
+<a href="index.html" class="nav-link active">新聞</a>
+</nav>
+</header>
+<div class="wrap">
+<div class="top"><a href="index.html">← 期別列表</a></div>
+<h1>📰 2027-01-01 <span style="color:var(--accent)">晚報</span></h1>
+<div class="sub">當日06:30–18:30｜10 個主題｜候選 95 篇精選 71 篇</div>
+<div class="nav"><a href="#t0">國安基金上限擬增至1兆元，金</a><a href="#t1">美債殖利率升至5.21%，創</a><a href="#t2">台積電2027年資本支出估增</a><a href="#t3">美伊戰事中斷全球20%能源供</a><a href="#t4">Gogoro銷量增16.83</a><a href="#t5">公路局調高貨運上限7.34%</a><a href="#t6">浩鼎（4174）獲3,000</a><a href="#t7">LiveOne償債1,100</a><a href="#t8">華容前三季淨利年增168.1</a><a href="#t9">帳面虧損不孤單，台股強勢仍有</a></div>
+<section class="theme" id="t0">
+<span class="tnum">01</span>
+<h2>國安基金上限擬增至1兆元，金融借款限額擬刪；四大基金借款3,000億元維持</h2>
+<div class="tmeta">今日臺股盤勢｜5 篇來源｜固定主題</div>
+<div class="art">國安基金修法初審聚焦擴大可運用資金、放寬金融機構借款限制，四大基金借款額度則不變。修法仍待立法院三讀，是本期與台股相關的政策訊息。</div>
+<ul class="facts"><li>立法院財政委員會於2026年12月23日初審通過國安基金條例修正草案。</li><li>國安基金可運用資金上限擬由5,000億元提高至1兆元。</li><li>修法擬刪除國安基金向金融機構借款最高2,000億元的限制。</li><li>國安基金向四大基金借款3,000億元上限維持不變。</li><li>財政部長莊翠雲表示，修法可望於2027年初三讀。</li></ul>
+
+
+<div class="watch">👁 2027年初立法院三讀進度。</div>
+<details><summary>原始報導（5）</summary><a href="https://money.udn.com/money/story/7307/9974888" target="_blank" rel="noopener">國安基金銀彈來了！財長莊翠雲：擴增規模年初有望三讀通過<span class="src">經濟日報｜01-01 13:02</span></a><a href="https://www.ctee.com.tw/news/20270101700616-430503" target="_blank" rel="noopener">國安基金第10次護盤待「解渴」 財長：擴大銀彈年初可望過關<span class="src">工商時報｜01-01 11:32</span></a><a href="https://www.ctee.com.tw/news/20270101700583-430702" target="_blank" rel="noopener">2026美股成績單出爐！美光狂飆138％、輝達慘跌近28％ 科技七巨頭僅3檔贏大盤<span class="src">工商時報｜01-01 12:25</span></a><a href="https://money.udn.com/money/story/123398/9974373" target="_blank" rel="noopener">美股2026漲幅不如歐股　AI熱潮與地緣風險成市場焦點<span class="src">經濟日報｜01-01 08:21</span></a><a href="https://money.udn.com/money/story/123398/9974321" target="_blank" rel="noopener">美股收盤／三大指數連四黑 寫逾十年最慘封關日 美伊戰火恐再起添通膨疑慮<span class="src">經濟日報｜01-01 07:13</span></a></details>
+</section><section class="theme" id="t1">
+<span class="tnum">02</span>
+<h2>美債殖利率升至5.21%，創27年年終新高；彭博商品指數年漲14.5%，通膨風險升溫</h2>
+<div class="tmeta">總經動態｜20 篇來源｜固定主題</div>
+<div class="art">地緣政治、保護主義與供應受限推升商品價格，通膨疑慮帶動美債殖利率走高，也壓縮央行寬鬆空間。台灣經濟展望偏強，但融資限制與工資、租金成本仍是企業和物價變數。</div>
+<ul class="facts"><li>美國10年期公債殖利率12月31日升15基點至5.21%，創27年年終新高。</li><li>彭博大宗商品指數2026年漲14.5%，創2021年來最大全年漲幅，推升2027年通膨風險。</li><li>賴清德預估台灣2027年經濟成長13.28%、出口逾9,000億美元。</li><li>主計總處估台灣2027年超額儲蓄達11.68兆元。</li><li>央行2026年12月因通膨升息半碼，並放寬部分購屋貸款成數。</li><li>銀行流動性、資本與授信限制，仍使部分中小企業及民眾融資不易。</li><li>花旗估聯準會2027年1月升息1碼，6、9、11月各降息1次；高盛估全年升息2次。</li><li>川普自2027年1月1日對進口精煉銅課15%關稅，推升銅價，2028年起稅率將提高至現行水準2倍。</li><li>台灣最低月薪2027年1月1日起調至30,900元、時薪205元，工資與租金成本可能推升售價。</li><li>大陸2026年前11月地方債發行10兆3,865億元，11月底債務餘額61兆7,361億元。</li><li>大陸前11月工業企業利潤年增14.8%，一般公共預算收入年增4.5%。</li></ul>
+
+
+<div class="watch">👁 留意2028年1月1日精煉銅關稅是否提高至現行水準2倍；花旗預估聯準會2027年6、9、11月降息，與高盛預測仍有差異。</div>
+<details><summary>原始報導（20）</summary><a href="https://www.ctee.com.tw/news/20270101700661-430702" target="_blank" rel="noopener">美債封關亮起「5％警訊」！知名經濟學家直言「遲早會有地方出問題」<span class="src">工商時報｜01-01 13:39</span></a><a href="https://www.ctee.com.tw/news/20270101700808-430603" target="_blank" rel="noopener">王至亮｜台灣超額儲蓄上看11.68兆元！央行鬆綁 為何房貸仍卡關？<span class="src">工商時報｜01-01 16:31</span></a><a href="https://www.ctee.com.tw/news/20270101700494-430702" target="_blank" rel="noopener">美股｜2大利空夾擊！四大指數慘淡封關 油價飆7％、美光苦吞連9黑<span class="src">工商時報｜01-01 10:50</span></a><a href="https://money.udn.com/money/story/5599/9975050" target="_blank" rel="noopener">2027年股市復甦有變數？大宗商品通膨威脅升溫<span class="src">經濟日報｜01-01 14:30</span></a><a href="https://www.ctee.com.tw/news/20270101700336-430101" target="_blank" rel="noopener">展望2028 ！賴清德元旦談話：朝六大方向邁進讓國家強大人民幸福<span class="src">工商時報｜01-01 09:00</span></a><a href="https://money.udn.com/money/story/7307/9974403" target="_blank" rel="noopener">賴總統：每年250億挺中小微企業 目標助百萬家導入AI<span class="src">經濟日報｜01-01 09:00</span></a><a href="https://money.udn.com/money/story/5603/9974864" target="_blank" rel="noopener">川普簽署法案禁售中國汽車至2042年　中：將採取反制措施<span class="src">經濟日報｜01-01 12:55</span></a><a href="https://money.udn.com/money/story/5599/9975066" target="_blank" rel="noopener">吉隆坡台校元旦升旗　駐馬來西亞代表盼深化台馬夥伴關係<span class="src">經濟日報｜01-01 14:45</span></a><a href="https://money.udn.com/money/story/5599/9974374" target="_blank" rel="noopener">川普對進口精煉銅課徵15%關稅　全球銅價飆漲供應恐更吃緊<span class="src">經濟日報｜01-01 08:30</span></a><a href="https://seekingalpha.com/article/4981410-long-term-treasury-yields-spike-20-year-treasury-yield-to-5-62-percent-10-year-to-5-21-percent-makes-for-peculiar-setup-for-2027" target="_blank" rel="noopener">Long-Term Treasury Yields Spike, 20-Year Treasury Yield To 5.62%, 10-Year To 5.21% - Makes For A Peculiar Setup For 2027<span class="src">Seeking Alpha｜01-01 15:40</span></a><a href="https://www.ctee.com.tw/news/20270101700552-430201" target="_blank" rel="noopener">《證交所》債券ETF停徵證交稅再延10年 主動式債券ETF新增3檔納入適用<span class="src">工商時報｜01-01 10:43</span></a><a href="https://money.udn.com/money/story/5599/9974370" target="_blank" rel="noopener">降息可能是2027年最大意外！花旗、高盛都看 Fed 今年轉向<span class="src">經濟日報｜01-01 08:17</span></a><a href="https://money.udn.com/money/story/5599/9974322" target="_blank" rel="noopener">川普2026年最後一天再掀美加貿易戰！汽車關稅將從25%升至35%<span class="src">經濟日報｜01-01 07:20</span></a><a href="https://seekingalpha.com/article/4981422-treasury-yields-snapshot-december-31-2026" target="_blank" rel="noopener">Treasury Yields Snapshot: December 31, 2026<span class="src">Seeking Alpha｜01-01 18:26</span></a><a href="https://money.udn.com/money/story/7307/9974658" target="_blank" rel="noopener">台灣經濟創雙位數成長　總統揭6大方向以實力守護和平<span class="src">經濟日報｜01-01 11:07</span></a><a href="https://money.udn.com/money/story/7307/9974576" target="_blank" rel="noopener">告別非核家園！賴總統：邁向2050淨零轉型、核三重啟依法進行<span class="src">經濟日報｜01-01 10:42</span></a><a href="https://money.udn.com/money/story/7307/9974513" target="_blank" rel="noopener">前瞻2027經濟 賴總統：逾705萬戶獲減稅、美對台投資四年逾15兆元<span class="src">經濟日報｜01-01 10:10</span></a><a href="https://www.ctee.com.tw/news/20270101700584-430803" target="_blank" rel="noopener">陸地方政府債台高築！去年前11月發債逾10兆 再融資規模超越新增債券<span class="src">工商時報｜01-01 12:34</span></a><a href="https://www.ctee.com.tw/news/20270101700572-430801" target="_blank" rel="noopener">陸經濟迎難而上三本帳 觀察指標揭韌性財政企業獲利與民間消費<span class="src">工商時報｜01-01 11:00</span></a><a href="https://money.udn.com/money/story/5648/9974547" target="_blank" rel="noopener">「時薪200元起」走入歷史 雇主加碼反縮手？只開法定門檻薪資比重暴增<span class="src">經濟日報｜01-01 10:30</span></a></details>
+</section><section class="theme" id="t2">
+<span class="tnum">03</span>
+<h2>台積電2027年資本支出估增29%；輝達分析師目標價隱含漲幅67%</h2>
+<div class="tmeta">AI與半導體｜16 篇來源｜固定主題</div>
+<div class="art">AI算力需求推升晶圓製程、封裝與資料中心供應鏈擴產，也帶動先進製程調價與光連接長約。供電、產能與成本壓力，則為擴張增添變數。</div>
+<ul class="facts"><li>台積電（2330）2027年資本支出估780億至820億美元，中值年增29%。</li><li>輝達2026年股價跌27.7%至134.85美元，分析師平均目標價223.88美元、隱含漲幅67%。</li><li>台積電先進製程傳調漲5%至10%，主因AI需求強、產能吃緊及成本上升。</li><li>賴清德稱政府與民間未來10年投入1,000億美元，建主權AI基礎建設及2GW算力。</li><li>政府每年提供250億元，目標2040年前協助至少100萬家中小微企業等導入AI。</li><li>康寧與Meta、亞馬遜各簽60億美元多年光連接協議，支援AI資料中心建置。</li><li>法人點名漢唐（2404）、兆聯實業（6944）等7家廠務工程廠，受惠供不應求。</li><li>欣興（3037）、景碩（3189）、南電（8046）載板擴產預算逾2,100億元。</li><li>台灣PCB業2027年整體投資預期達3,500億至4,200億元以上，多層板與HDI產能較早量產。</li><li>台灣PCB業2026至2028年電力缺口估44GW，機櫃出貨受阻恐使訂單遞延。</li><li>載板2027至2028年供給缺口估約兩成；AI伺服器板朝30層以上發展。</li><li>TrendForce預估2027年第1季PC DRAM合約價季漲0%至5%，HBM供應仍吃緊。</li><li>台中精機2026年新興產業客戶占比近6成，預期2027年營運成長約1成。</li><li>Zapier測試中Gemini 4 Neon通過率為71%。</li></ul>
+
+
+<div class="watch">👁 留意台積電2027年資本支出展望，以及2027至2028年載板供需；美國期中選舉對台灣PCB產業的風險集中於2028年。</div>
+<details><summary>原始報導（16）</summary><a href="https://money.udn.com/money/story/5607/9974915" target="_blank" rel="noopener">廠務族群評價具上修空間 法人點名優先關注七檔<span class="src">經濟日報｜01-01 13:16</span></a><a href="https://money.udn.com/money/story/5612/9974894" target="_blank" rel="noopener">研調：美國期中選舉對台灣 PCB 產業影響風險集中在 2028年<span class="src">經濟日報｜01-01 13:04</span></a><a href="https://money.udn.com/money/story/123398/9974981" target="_blank" rel="noopener">輝達股價去年跌27% 分析師仍押注2027將翻身 原因曝光<span class="src">經濟日報｜01-01 13:48</span></a><a href="https://money.udn.com/money/story/5612/9974879" target="_blank" rel="noopener">台積電傳調漲先進製程價格　手機晶片廠壓力恐加劇<span class="src">經濟日報｜01-01 13:00</span></a><a href="https://www.ctee.com.tw/news/20270101700503-430101" target="_blank" rel="noopener">晶片MIT和中國製造截然不同 賴清德：台灣居全球不可或缺地位<span class="src">工商時報｜01-01 11:06</span></a><a href="https://money.udn.com/money/story/5612/9975099" target="_blank" rel="noopener">台商 PCB 載板投資2027年將創新高<span class="src">經濟日報｜01-01 15:13</span></a><a href="https://www.ctee.com.tw/news/20270101700011-431003" target="_blank" rel="noopener">記憶體廠賺翻天、股價卻腰斬！6大考驗浮現 18年前的噩夢會重演嗎？<span class="src">工商時報｜01-01 07:57</span></a><a href="https://money.udn.com/money/story/123398/9975088" target="_blank" rel="noopener">輝達股價創4年最差表現　華爾街仍看好2027翻身<span class="src">經濟日報｜01-01 15:00</span></a><a href="https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html" target="_blank" rel="noopener">Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?<span class="src">Yahoo Finance｜01-01 07:13</span></a><a href="https://money.udn.com/money/story/7307/9974391" target="_blank" rel="noopener">2027新年六大方向「含鼓勵加薪！」賴總統元旦致詞全文曝<span class="src">經濟日報｜01-01 08:52</span></a><a href="https://www.ctee.com.tw/news/20270101700774-430502" target="_blank" rel="noopener">記憶體價格拐點到了？DDR4終結連8漲、DDR5跌近1成 研調下修首季漲幅預測<span class="src">工商時報｜01-01 15:40</span></a><a href="https://www.ctee.com.tw/news/20270101700013-431003" target="_blank" rel="noopener">台股震盪中找機會！AI投資風向變了 從ASIC到機器人 11檔受惠股出列<span class="src">工商時報｜01-01 07:09</span></a><a href="https://seekingalpha.com/article/4981404-tsmc-the-ai-boom-is-far-from-over-but-the-growth-premium-is-gone" target="_blank" rel="noopener">TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone<span class="src">Seeking Alpha｜01-01 12:29</span></a><a href="https://finance.yahoo.com/technology/ai/articles/musk-google-gemini-probably-3-002024747.html" target="_blank" rel="noopener">Musk on Google&#x27;s Gemini: &quot;We Probably Need the 3.6T to Match Neon 2.&quot; That&#x27;s a Win for Alphabet<span class="src">Yahoo Finance｜01-01 08:20</span></a><a href="https://money.udn.com/money/story/5612/9974533" target="_blank" rel="noopener">台中精機攜手台廠攻半導體關鍵轉子　新興客戶占比近6成<span class="src">經濟日報｜01-01 10:21</span></a><a href="https://money.udn.com/money/story/7307/9975262" target="_blank" rel="noopener">經濟部：AI造假影片等謠言讓民眾憂心 著手研議水庫型光電板移位<span class="src">經濟日報｜01-01 17:57</span></a></details>
+</section><section class="theme" id="t3">
+<span class="tnum">04</span>
+<h2>美伊戰事中斷全球20%能源供應；伊朗邀5國於2027年1月3日會談</h2>
+<div class="tmeta">伊朗戰事與區域局勢｜7 篇來源</div>
+<div class="art">美伊停戰協議破裂，荷莫茲海峽封鎖與攻擊風險使戰事陷入僵局，也衝擊能源供應。美方評估可能重啟攻勢之際，伊朗仍透過區域會議保留外交途徑。</div>
+<ul class="facts"><li>2026年2月28日美國與以色列對伊朗發動軍事行動，戰事陷入僵局。</li><li>2026年6月美伊停戰協議破裂，荷莫茲海峽因油輪遇襲及美國封鎖成為僵局焦點。</li><li>川普2026年12月31日稱尚未決定重啟大規模攻擊，且無立即行動計畫。</li><li>美國官員稱川普2026年12月30日與國安顧問開會，權衡對伊朗軍事選項。</li><li>伊朗警告若美方再攻擊，報復範圍將比以往更廣；外長阿拉奇稱武裝部隊已整裝待發。</li><li>伊朗擬於2027年1月3日與卡達等5國外長會談，保留外交途徑。</li><li>美伊戰爭導致荷莫茲海峽封鎖，全球20%的石油及天然氣供應一度中斷。</li><li>各國釋出4億桶戰略儲備、調整供應路線並減少需求，石油運輸逐步恢復。</li><li>布魯警告，庫存減少及荷莫茲海峽再度關閉仍是能源市場風險。</li><li>專家對戰事能否於2027年停火看法分歧。</li></ul>
+
+
+<div class="watch">👁 留意2027年1月3日伊朗與5國外長會議，以及美方是否重啟攻擊、荷莫茲海峽是否再度關閉。</div>
+<details><summary>原始報導（7）</summary><a href="https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html" target="_blank" rel="noopener">Will the Iran war end in 2027? Why experts see a prolonged standoff<span class="src">CNBC｜01-01 13:01</span></a><a href="https://money.udn.com/money/story/5599/9974335" target="_blank" rel="noopener">Axios：川普稱尚未決定是否再打伊朗！上次這樣說時已下令攻擊<span class="src">經濟日報｜01-01 07:38</span></a><a href="https://www.ctee.com.tw/news/20270101700576-430701" target="_blank" rel="noopener">川普稱尚未決定是否重啟攻擊伊朗 批德黑蘭領導表現不佳<span class="src">工商時報｜01-01 11:01</span></a><a href="https://money.udn.com/money/story/5599/9974840" target="_blank" rel="noopener">川普稱尚未決定再攻打伊朗　美媒指開戰前也曾這麼說<span class="src">經濟日報｜01-01 12:31</span></a><a href="https://money.udn.com/money/story/5599/9974833" target="_blank" rel="noopener">影／川普稱不會立即攻擊伊朗！但批德黑蘭行為不當 要動手也不會預告<span class="src">經濟日報｜01-01 12:26</span></a><a href="https://money.udn.com/money/story/5599/9975052" target="_blank" rel="noopener">全球去年為何能躲過經濟危機？專家揭3原因 示警今年2風險<span class="src">經濟日報｜01-01 14:31</span></a><a href="https://money.udn.com/money/story/5599/9974774" target="_blank" rel="noopener">川普稱暫無攻擊行動　但批伊朗行為不端<span class="src">經濟日報｜01-01 12:00</span></a></details>
+</section><section class="theme" id="t4">
+<span class="tnum">05</span>
+<h2>Gogoro銷量增16.83%；小米交付逾43萬輛未達目標；BYD海外出貨增76.5%</h2>
+<div class="tmeta">電動車品牌銷量與拓展｜4 篇來源</div>
+<div class="art">各品牌表現分化：Gogoro銷量增長、小米交付未達年初目標，BYD全球銷售持平但海外出貨擴大。小鵬則將海外倍增列為2027年拓展方向。</div>
+<ul class="facts"><li>Gogoro（6902）2026年銷量3萬2917輛，年增16.83%，市占率4.44%。</li><li>Gogoro在台北市市占率達15.11%。</li><li>台灣2026年電動機車銷量4萬0227輛，年減18.29%。</li><li>小米汽車2026年交付逾43萬輛，未達年初55萬輛目標。</li><li>小米汽車累計交付量即將突破100萬輛。</li><li>新一代小米SU7「薰衣草紫」選配價7000元人民幣，至2027年2月28日前可免費選裝。</li><li>小鵬汽車2026年12月交付連續第二個月突破6萬輛，月、季及全年交車量均創新高。</li><li>小鵬汽車計畫2027年推出更多全球市場車款，力拚海外銷量成長一倍以上。</li><li>BYD 2026年售出460萬輛，全球銷售與2025年大致持平。</li><li>BYD乘用車及皮卡2026年海外出貨180萬輛，年增76.5%。</li><li>BYD表示，海外競爭與貿易摩擦加劇，為出口動能帶來壓力。</li></ul>
+
+
+<div class="watch">👁 留意小鵬汽車2027年全球市場車款推出及海外銷量能否成長一倍以上；小米SU7「薰衣草紫」免費選裝期限為2027年2月28日。</div>
+<details><summary>原始報導（4）</summary><a href="https://www.ctee.com.tw/news/20270101700800-430503" target="_blank" rel="noopener">《產業》2026年機車市場年增4.7% Gogoro逆勢成長16.8%<span class="src">工商時報｜01-01 14:57</span></a><a href="https://www.ctee.com.tw/news/20270101700550-430801" target="_blank" rel="noopener">雷軍公布小米汽車成績單 全年交付43萬輛、累計將破百萬<span class="src">工商時報｜01-01 10:41</span></a><a href="https://www.ctee.com.tw/news/20270101700600-430804" target="_blank" rel="noopener">小鵬汽車交車量再創新高 2027年海外銷量拚翻倍<span class="src">工商時報｜01-01 12:37</span></a><a href="https://www.reuters.com/business/autos-transportation/byd-sells-46-million-vehicles-2026-growth-stays-flat-2027-01-01" target="_blank" rel="noopener">BYD sells 4.6 million vehicles in 2026 as growth stays flat<span class="src">Reuters｜01-01 17:47</span></a></details>
+</section><section class="theme" id="t5">
+<span class="tnum">06</span>
+<h2>公路局調高貨運上限7.34%至7.75元/噸公里；巴拿馬改道每航次最高300萬美元</h2>
+<div class="tmeta">貨運漲價與繞航成本｜3 篇來源</div>
+<div class="art">國內公路貨運運價上限調高，業者已申報調整運價；另一方面，聖嬰造成的乾旱可能加劇巴拿馬運河通行限制，推高船舶繞航成本。</div>
+<ul class="facts"><li>公路局將公路貨運基本運價上限由7.22元調至7.75元/噸公里，調幅7.34%。</li><li>新竹物流、嘉里大榮物流（2608）及冠捷國際物流已報請調漲貨運運價，最高約7.34%。</li><li>新竹物流表示，運價漲幅控制在7%左右。</li><li>嘉里大榮物流已調整運價；中華郵政現階段暫無調整郵資規劃。</li><li>世界氣象組織預期，史上最強聖嬰現象將持續至2027年3月，影響可能延續至高峰期後。</li><li>巴拿馬運河11月降雨創新低，預計下調吃水限制1英尺。</li><li>若巴拿馬運河限制貨船通行，改道每船每航次成本最高300萬美元。</li><li>美銀分析師稱，高燃料與肥料成本及作物歉收風險，可能使2026至2027作物季成為史上成本最高之一。</li></ul>
+
+
+<div class="watch">👁 留意巴拿馬運河下調吃水限制1英尺後是否限制貨船通行，以及聖嬰是否延續至2027年3月。</div>
+<details><summary>原始報導（3）</summary><a href="https://money.udn.com/money/story/5612/9975084" target="_blank" rel="noopener">宅配貨運漲價！ 三業者齊漲 中華郵政：暫不跟進<span class="src">經濟日報｜01-01 15:15</span></a><a href="https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html" target="_blank" rel="noopener">The strongest El Niño in decades is set to push up shipping and food prices in 2027<span class="src">CNBC｜01-01 13:01</span></a><a href="https://money.udn.com/money/story/5648/9974860" target="_blank" rel="noopener">貨運基本運價上限可調高7.34%　中華郵政暫無規劃調整<span class="src">經濟日報｜01-01 12:54</span></a></details>
+</section><section class="theme" id="t6">
+<span class="tnum">07</span>
+<h2>浩鼎（4174）獲3,000萬美元授權金；美泰（Mattel）收購構想估值60億美元</h2>
+<div class="tmeta">企業授權、持股與收購交易｜4 篇來源</div>
+<div class="art">企業交易呈現不同進展：浩鼎以授權案取得首期簽約金，景美引入策略股東深化半導體合作；美泰收購則仍處評估階段，尚未形成協議。</div>
+<ul class="facts"><li>浩鼎（4174）與諾華授權案首期簽約金為3,000萬美元。</li><li>Technoprobe以每股253元私募認購景美科技（7899）308.8萬股，總額約7.81億元。</li><li>認購完成後，Technoprobe持有景美科技10%股權，並可提名1席董事候選人。</li><li>景美與Technoprobe深化探針卡關鍵結構件及精密加工合作，拓展全球測試介面市場。</li><li>Authentic Brands評估收購美泰，並邀Zuru擔任營運合作夥伴。</li><li>雙方可能分工接手美泰部分品牌或業務線，目前尚無最終協議。</li><li>美泰尚未決定是否出售；市場收購構想每股逾20美元、估值約60億美元。</li></ul>
+
+
+<div class="watch">👁 留意景美與Technoprobe交易是否完成，以及美泰是否決定出售、各方能否達成最終協議。</div>
+<details><summary>原始報導（4）</summary><a href="https://www.ctee.com.tw/news/20270101700015-431003" target="_blank" rel="noopener">生技股燒錢多年終於看見曙光？ 拆解浩鼎、昱展、泰福-KY的翻身底牌與獲利前景<span class="src">工商時報｜01-01 07:23</span></a><a href="https://www.ctee.com.tw/news/20270101700772-430501" target="_blank" rel="noopener">景美引進國際探針卡大廠入股 Technoprobe斥資7.81億元取得10％股權<span class="src">工商時報｜01-01 15:46</span></a><a href="https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7da65881-a739-45a2-8b77-503225d7a965" target="_blank" rel="noopener">《強勢美股特報》MAT等1檔<span class="src">MoneyDJ｜01-01 12:02</span></a><a href="https://money.udn.com/money/story/5612/9975191" target="_blank" rel="noopener">探針卡廠Technoprobe入股景美科技　取10%股權<span class="src">經濟日報｜01-01 16:46</span></a></details>
+</section><section class="theme" id="t7">
+<span class="tnum">08</span>
+<h2>LiveOne償債1,100萬美元；Standard Lithium需籌9,200萬美元</h2>
+<div class="tmeta">企業融資與債務動向｜3 篇來源</div>
+<div class="art">企業融資動向呈現兩端：LiveOne持續償債並解除現金限制，Standard Lithium因投資決策延後及預期款項落空而面臨投產前資金需求；兆捷則透過現增補充營運資金。</div>
+<ul class="facts"><li>LiveOne已償還JGB優先債務1,100萬美元，其中最近60天償還800萬美元。</li><li>LiveOne另償還JGB次順位債務270萬美元，JGB餘債為650萬美元。</li><li>JGB餘下650萬美元將於未來18至24個月償還，不再限制或扣留LiveOne現金。</li><li>Standard Lithium不再預期取得Equinor 4,000萬美元款項。</li><li>Standard Lithium最終投資決策延至2027年第一季末後。</li><li>Standard Lithium投產前可能需籌9,200萬美元。</li><li>Standard Lithium若以發股籌資，股權稀釋幅度為27.5%。</li><li>Standard Lithium改善借款並降低德州支出，可把稀釋降至13%。</li><li>兆捷科技（6959）上市前現增382.2萬股，暫定每股115元，募集資金充實營運資金。</li></ul>
+
+
+<div class="watch">👁 Standard Lithium最終投資決策延至2027年第一季末後；LiveOne剩餘債務預計於未來18至24個月償還。</div>
+<details><summary>原始報導（3）</summary><a href="https://seekingalpha.com/article/4981375-podcastone-inc-podc-discusses-b2b-expansion-debt-reduction-and-strategic-initiatives-prepared" target="_blank" rel="noopener">PodcastOne, Inc. (PODC) Discusses B2B Expansion, Debt Reduction and Strategic Initiatives Prepared Remarks Transcript<span class="src">Seeking Alpha｜01-01 08:48</span></a><a href="https://seekingalpha.com/article/4981409-standard-lithium-promising-project-with-financing-problem" target="_blank" rel="noopener">Standard Lithium: A Promising Project With A Financing Problem<span class="src">Seeking Alpha｜01-01 15:55</span></a><a href="https://money.udn.com/money/story/5612/9974954" target="_blank" rel="noopener">電子特氣廠兆捷元月創新板掛牌 現增382.2萬股 每股暫定115元<span class="src">經濟日報｜01-01 13:38</span></a></details>
+</section><section class="theme" id="t8">
+<span class="tnum">09</span>
+<h2>華容前三季淨利年增168.1%；遠雄港股利發放率估逾70%</h2>
+<div class="tmeta">台廠獲利與股利訊號｜4 篇來源</div>
+<div class="art">本期台廠獲利訊號分化：華容獲利主要受業外收益推升，日勝化則在營收成長下仍面臨原料成本壓力。遠雄港營運與負債改善預期，則帶動股利發放率看升。</div>
+<ul class="facts"><li>華容（5328）前三季稅後淨利1.02億元，年增168.1%，每股盈餘0.58元。</li><li>華容前三季營收8.11億元，年增23.5%；業外收益1.01億元是獲利成長主因。</li><li>研揚（6579）處分並重新取得牧德各1,298千股，認列利益新臺幣108,642千元。</li><li>研揚持有牧德1,298千股、持股2.03%，金融資產分類由FVPL調整為FVOCI。</li><li>日勝化（1735）前11月營收23.27億元，年增10.84%；前三季稅後純益4,696萬元，年增133.39%。</li><li>日勝化直接材料成本至10、11月較年初增加約8%至9%，公司審慎看待2027年營運。</li><li>日勝化將持續研發超臨界發泡鞋材等應用，以拓展產品應用。</li><li>遠雄港（5607）預期2026年第4季營收優於預期，並估2027年第4季負債比率由56.7%降至52.6%。</li><li>遠雄港股利發放率可望升至70%以上，2026年現金股息預估創新高。</li><li>遠雄港預計2027年下半年調漲自貿港區管理費，並向民航局爭取調高倉租。</li></ul>
+
+
+<div class="watch">👁 留意遠雄港2026年第4季營收，以及2027年下半年自貿港區管理費調漲與向民航局爭取調高倉租的進展。</div>
+<details><summary>原始報導（4）</summary><a href="https://www.ctee.com.tw/news/20270101700844-430201" target="_blank" rel="noopener">《電零組》華容拚毛利率回升 鎖定3大營運方向<span class="src">工商時報｜01-01 16:30</span></a><a href="https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5d970110-f96e-4b17-ae03-5e0eba2d2d4e" target="_blank" rel="noopener">研揚115/8/7~12/31將牧德1,298張資產分類調整至FVOCI，認列利益約1.09億元(補充)<span class="src">MoneyDJ｜01-01 07:28</span></a><a href="https://money.udn.com/money/story/5612/9974909" target="_blank" rel="noopener">日勝化法說會／審慎看2027年營運 臨界發泡技術拚開拓鞋材市場<span class="src">經濟日報｜01-01 13:12</span></a><a href="https://money.udn.com/money/story/5710/9975134" target="_blank" rel="noopener">調漲租金及股息發放率提升可期 法人稱遠雄港評價低估<span class="src">經濟日報｜01-01 15:51</span></a></details>
+</section><section class="theme" id="t9">
+<span class="tnum">10</span>
+<h2>帳面虧損不孤單，台股強勢仍有高檔疑慮</h2>
+<div class="tmeta">PTT股版風向｜5 篇來源</div>
+<div class="art">本期留言最有共鳴的，不是誰賺最多，而是「賠錢的不只我」：不少人說今年進場或定期定額買0050也遇到帳面虧損，並指出股版常有報喜不報憂。有人主張沒賣就不算賠、續抱累積；也有人警告空頭可能才剛開始，對後市不敢樂觀。台股年漲幅亮眼，部分留言稱市場仍強、肉還很多，並把台積電與護盤視為支撐；另一派則覺得漲勢過猛，寧可等回檔。需留意的是，大成鋼與世界雖分居提及熱度前二，摘要未提供其個股多空共識，不能只憑熱度判方向。AI議題也有兩面：網攻討論引出金融資安疑慮，有人看好資安股需求延續；機器人與FSD則有人看好通用模型進步，也有人認為現有自駕仍受長尾問題限制，封閉任務的成果不足以證明具備泛化能力。</div>
+<ul class="facts"><li>大成鋼：提及熱度居首，摘要未提供個股多空共識</li><li>世界：提及熱度第二，摘要未提供個股方向</li><li>台積電：部分留言視為台股強勢與不易大跌的支撐</li><li>0050：今年進場者有人帳面虧損，續抱與看空並存</li><li>資安股：有人看好防護需求延續，網銀風險也引發疑慮</li><li>FSD：有人看好模型進步，也有人認為距真正自主駕駛仍遠</li></ul>
+<div class="hotrow"><span class="hotchip"><b>大成鋼</b> 2027｜熱度 38</span><span class="hotchip"><b>世界</b> 5347｜熱度 31</span><span class="hotchip"><b>台積電</b> 2330｜熱度 13</span><span class="hotchip"><b>聚亨</b> 2022｜熱度 4</span><span class="hotchip"><b>威致</b> 2028｜熱度 4</span><span class="hotchip"><b>長榮</b> 2603｜熱度 3</span><span class="hotchip"><b>數字</b> 5287｜熱度 3</span><span class="hotchip"><b>長榮航</b> 2618｜熱度 2</span><span class="hotchip"><b>國巨</b> 2327｜熱度 2</span><span class="hotchip"><b>台達電</b> 2308｜熱度 2</span></div>
+<details open><summary>網友反映（5 篇）</summary><div class="post"><div class="ptitle"><a href="https://www.ptt.cc/bbs/Stock/M.1798764338.A.62D.html" target="_blank" rel="noopener">Re: [請益] 跟中國機器人相比tesla的優勢是？</a><span class="sent mix">分歧</span></div><div class="pmeta">窗內 360 則留言</div><ul><li>有留言認為FSD仍受模型能力與長尾問題限制，版本更新也可能帶來新問題。</li><li>有留言認為現有自駕多停留在Level 2，距離真正自主駕駛仍遠。</li><li>另有：有留言看好通用模型持續進步，認為推論速度與成本問題未來可改善，甚至可能勝過專用模型。</li><li>另有：有留言認為濃霧等極端環境下，攝影機與雷達都受物理限制。</li></ul></div><div class="post"><div class="ptitle"><a href="https://www.ptt.cc/bbs/Stock/M.1798761525.A.6D0.html" target="_blank" rel="noopener">[心得] 小資賠錢年報 （股版只有我賠錢嗎？）</a><span class="sent bear">偏空</span></div><div class="pmeta">窗內 127 則留言</div><ul><li>不少人也在賠錢，認為虧損者不想發文，股版有報喜不報憂現象。</li><li>今年才進場或定期定額買0050等ETF的人，常遇到帳面虧損。</li><li>留言者分享虧損從數萬元到數十萬元不等，安慰原PO不孤單。</li><li>不少人認為未賣出不算賠，鼓勵續抱或持續累積。</li><li>另有：有人看好指數長期向上，認為續抱、持續定期定額有機會翻正。</li><li>另有：也有人警告空頭可能才剛開始，建議換股或預期更大跌幅。</li></ul></div><div class="post"><div class="ptitle"><a href="https://www.ptt.cc/bbs/Stock/M.1798771912.A.1CA.html" target="_blank" rel="noopener">[新聞] AI網攻偷走數百萬人民幣！中國四大銀行急</a><span class="sent bear">偏空</span></div><div class="pmeta">窗內 107 則留言</div><ul><li>多數擔憂AI網攻威脅金融資安，網銀與電子支付保障不足</li><li>有人看好資安股續漲，認為防護需求仍未結束</li><li>部分留言主張保留紙鈔，認為無現金支付風險較高</li><li>另有人質疑損失金額或懷疑內鬼、平帳，未必是AI所為</li></ul></div><div class="post"><div class="ptitle"><a href="https://www.ptt.cc/bbs/Stock/M.1798764935.A.22A.html" target="_blank" rel="noopener">[情報] 世界主要股市年漲幅排行12/31</a><span class="sent mix">分歧</span></div><div class="pmeta">窗內 78 則留言</div><ul><li>台股年漲約34%居全球前列，網友稱世界強、肉還很多</li><li>有人認為台積電與護盤支撐台股，市場不易大跌</li><li>另有人認為台股漲幅過猛、肥肉留待下殺，羨慕歐股穩漲</li></ul></div><div class="post"><div class="ptitle"><a href="https://www.ptt.cc/bbs/Stock/M.1798788310.A.FFF.html" target="_blank" rel="noopener">[新聞] 365位元組程式碼搞定機器人轉筆，OpenAI</a><span class="sent mix">分歧</span></div><div class="pmeta">窗內 52 則留言</div><ul><li>認為是既有理論整合與工程實作，靠尋找規律動作完成任務</li><li>指出實驗條件封閉且預先限定，不能據此視為AGI或具備泛化能力</li><li>有人看好機器人自我試誤與工業應用，也有人對AI發展感到擔憂</li><li>另有人認為封閉任務用傳統最佳化也能做好，AI仍有誤差與限制</li></ul></div></details>
+<div class="watch">👁 觀察台股強勢能否延續、回檔疑慮是否升高，以及FSD與機器人能力能否跨出封閉任務限制。</div>
+
+</section>
+</div>
+<footer><div class="fline">本網站內容為機器學習模型之研究模擬結果，非投資建議；股市有風險，投資請獨立判斷。</div></footer></body></html>
